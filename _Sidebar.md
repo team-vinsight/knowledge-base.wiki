@@ -10,7 +10,7 @@
   * [Siyi A8 Mini](Hardware/siyi-a8-mini)
 * VSLAM
   * [Overview](VSLAM/Overview)
-  * [cuVSLAM](VSLAM/cuvslam)
+  * [cuVSLAM](VSLAM/cuvslam.md)
   * [DF-VO](VSLAM/df-vo)
   * [DROID-SLAM](VSLAM/droid-slam)
   * [Omni-Swarm](VSLAM/omni-swarm)
